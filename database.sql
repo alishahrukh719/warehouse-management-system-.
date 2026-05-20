@@ -1,0 +1,10 @@
+CREATE DATABASE IF NOT EXISTS warehouse_db;
+
+USE warehouse_db;
+
+CREATE TABLE IF NOT EXISTS product (
+    id BIGINT PRIMARY KEY AUTO_INCREMENT,
+    name VARCHAR(255) NOT NULL,
+    quantity INT NOT NULL,
+    price DECIMAL(19, 2) NOT NULL
+);
